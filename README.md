@@ -2,7 +2,7 @@
 
 Official PyTorch implementation of
 **["Loss-Curvature Matching for Dataset Selection and Condensation"](https://arxiv.org/pdf/2303.04449v1.pdf)** (AISTATS 2023) by
-[Seungjae Shin*](https://sites.google.com/view/seungjae-shin),
+[Seungjae Shin*](https://sjshin-ai.github.io/),
 [HeeSun Bae*](https://sites.google.com/view/baeheesun),
 [Donghyeok Shin](https://aailab.kaist.ac.kr/xe2/members_phdstudent/20976),
 [Weonyoung Joo](https://scholar.google.co.kr/citations?user=r2eJgW4AAAAJ&hl=ko&oi=ao),
